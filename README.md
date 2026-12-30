@@ -105,7 +105,7 @@
       📄 <b>Reflection Assignment 1</b>
     </td>
     <td>
-      <a href="Reflection Assignment 1">View PDF</a><br>
+      <a href="Reflection%20Assignment%201.pdf">Reflection</a><br>
       My personal reflection on the NALI 2026 event and learning experience.
     </td>
   </tr>
