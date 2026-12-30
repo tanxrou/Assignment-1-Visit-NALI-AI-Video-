@@ -1,12 +1,7 @@
 
 <div align="center">
 
-  <h1>🌏 NALI 2026</h1>
-  <h2>NEW ACADEMIA LEARNING INNOVATION</h2>
-
-  <p>
-    <b>Explore • Experience • Innovate • Inspire</b>
-  </p>
+  <img src="./nali2026-banner.svg" width="100%" />
 
   <img src="https://img.shields.io/badge/EVENT-NALI_2026-6366f1?style=for-the-badge" alt="NALI 2026">
   <img src="https://img.shields.io/badge/FOCUS-EDUCATIONAL_INNOVATION-2563eb?style=for-the-badge" alt="Educational Innovation">
