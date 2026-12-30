@@ -147,7 +147,8 @@
     <b>Thank you for visiting my NALI 2026 repository!</b>
   </p>
 
-  <img src="https://img.shields.io/badge/Made%20With-❤️-red?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Powered%20By-Creativity-blueviolet?style=for-the-badge">
-
 </div>
+
+<footer>
+    <p align="center">&copy; 2026 Tan Xin Rou. All rights reserved.</p>
+</footer>
